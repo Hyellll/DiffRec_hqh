@@ -19,4 +19,4 @@ DiffRec 是给出用户的下一步点击概率，所以需要准备topK即可
 ---
 
 ## Acknowledgments
-This project uses code from [ReChorus](https://github.com/THUwangcy/ReChorus) which is released under the MIT License.
+This project uses code from [ReChorus](https://github.com/THUwangcy/ReChorus) which is released under the MIT License.# DiffRec_hqh
